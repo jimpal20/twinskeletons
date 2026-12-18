@@ -51,7 +51,7 @@ Steady Ground Coaching Institute sells a self-paced online program that trains c
 |---|---|---|
 | **Free mini-course:** "Listening Like a Coach" (3 short lessons) | Free (email required) | Builds the email list; lets people see the quality before buying |
 | **Certified Life Coach (CLC) Program** | **$297** (launch: **$197** for the first 50 students or first 3 months) | Main product: full course, practice requirements, final review, credential |
-| **CLC Renewal** (later, year 2) | ~$49/year | Keeps the credential active: 2 short continuing-education lessons + ethics re-signing. Optional; an expired credential shows as "lapsed" on the verify page |
+| **CLC Renewal** (later, year 2) | ~$49 every 2 years | Keeps the credential active: 2 short continuing-education lessons, 10 more logged coaching hours, ethics re-signing. Optional; an expired credential shows as "lapsed" on the verify page |
 | **Specialty courses** (later) | $97–$197 each | For example: career transition coaching, health-habit coaching |
 
 **Payment plan:** Payhip supports installment payments; offer 3 × $109 for the $297 price.
