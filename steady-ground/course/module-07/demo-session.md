@@ -1,6 +1,6 @@
 # Module 7 Demo: Values and a Belief
 
-Grace, 61, recently widowed two years ago, says she's ready to "figure out what's next." The coach is a CLC graduate. (Note: Grace has said she's been seeing a grief counselor and feels steady. The coach checked this in the first session; coaching here is alongside, not instead of, that support.)
+Grace, 61, widowed two years ago, says she's ready to "figure out what's next." The coach is a CLC graduate. (Note: Grace has said she's been seeing a grief counselor and feels steady. The coach checked this in the first session; coaching here is alongside, not instead of, that support.)
 
 > **Coach:** What would you like to leave with today?
 > **Grace:** Some idea of what to do with my time. My daughter keeps sending me volunteer listings. The library, the hospital. I feel like I *should* pick one.
