@@ -76,6 +76,8 @@ Hours are study time for videos, reading, quiz, and exercises. Practice coaching
 | `quiz.md` | 10 scenario-based questions with answers and explanations |
 | `practice.md` | Drills, the practice assignment, and reflection questions |
 
+Module 13 has `final-exam.md` (50 questions) in place of `quiz.md`, and its `practice.md` is the final submission checklist.
+
 ## Requirements to earn the CLC
 
 All requirements are listed publicly on the standards page (`../credential/clc-standards.md`).
